@@ -1,0 +1,7 @@
+{
+  "name": "PostCraft AI",
+  "description": "A high-performance AI-powered social media post generator that crafts optimized content for Instagram, LinkedIn, Twitter/X, and Facebook with brand voice consistency and image analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
